@@ -10,7 +10,7 @@ public class Config {
     private final SharedPreferences sp;
 
     public Config() {
-        XSharedPreferences x = new XSharedPreferences(BuildConfig.APPLICATION_ID, SettingsActivity.PREFS);
+        XSharedPreferences x = new XSharedPreferences("com.nika.belajarbahasa", SettingsActivity.PREFS);
         x.makeWorldReadable();
         x.reload();
         this.sp = x;
